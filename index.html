@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1769aa">
+  <title>NerdBOT — Talk to me</title>
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="top-inner">
+      <a class="brand-small" href="/" aria-label="NerdBOT home"><img src="https://static.thenounproject.com/png/100096-200.png" alt="NerdBOT icon"><span>NerdBOT</span></a>
+      <nav><a href="#chat">Chat</a><a href="#about">About</a><button id="clearBtn" class="nav-button" type="button">Clear conversation</button></nav>
+    </div>
+  </header>
+
+  <main class="page" id="chat">
+    <section class="hero">
+      <img class="hero-logo" src="https://static.thenounproject.com/png/100096-200.png" alt="NerdBOT logo">
+      <div><h1>NerdBOT</h1><p class="tagline">A curious little bot with a lot to say.</p></div>
+    </section>
+
+    <section class="chat-shell" aria-label="NerdBOT conversation">
+      <div class="chat-heading"><span class="online-dot"></span><strong>Conversation</strong><span class="heading-note">Your chat is saved on this device</span></div>
+      <div id="messages" class="messages" aria-live="polite">
+        <article class="message bot"><div class="avatar">N</div><div class="bubble-wrap"><div class="sender">NerdBOT <time>now</time></div><div class="bubble">Hey. I'm NerdBOT. Say something interesting… or something completely random. 🤓</div><div class="message-actions"><button class="copy-btn" type="button" data-copy="Hey. I'm NerdBOT. Say something interesting… or something completely random. 🤓">Copy</button></div></div></article>
+      </div>
+      <div id="typing" class="typing" hidden><span></span><span></span><span></span><em>NerdBOT is thinking</em></div>
+      <div id="notice" class="notice" role="status" hidden></div>
+      <form id="chatForm" class="composer">
+        <label class="sr-only" for="messageInput">Your message</label>
+        <textarea id="messageInput" rows="2" maxlength="2000" placeholder="Say something to NerdBOT…" required></textarea>
+        <div class="composer-bottom"><span class="hint">Press Enter to send · Shift + Enter for a new line</span><button id="sendBtn" class="send-btn" type="submit"><span>Send</span><span aria-hidden="true">➤</span></button></div>
+      </form>
+      <div class="tools-row"><label class="toggle"><input type="checkbox" id="ttsToggle"><span class="switch"></span><span>Read replies aloud</span></label><button id="stopVoice" type="button" class="text-btn">Stop voice</button><span class="saved-label" id="savedLabel">Auto-save on</span></div>
+    </section>
+    <footer id="about">NerdBOT is an independent chatbot project. It is not affiliated with Cleverbot.</footer>
+  </main>
+  <script src="/script.js" defer></script>
+</body>
+</html>
